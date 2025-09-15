@@ -36,11 +36,29 @@ const LoginScreen: React.FC = () => {
         onChangeText={setPassword}
       />
 
+      <InputField
+        label="No Telp"
+        placeholder="Masukan no telp anda"
+        secureTextEntry
+        value={password}
+        onChangeText={setPassword}
+      />
+
       <ButtonCustom text="Sign In" color="orange" onPress={handleLogin} />
       <ButtonCustom
-        text="Sign in with Google"
+        text="Sign In with Google"
         color="red"
         onPress={() => handleSocialLogin('Google')}
+      />
+      <ButtonCustom
+        text="Sign In with Facebook"
+        color="blue"
+        onPress={() => handleSocialLogin('Facebook')}
+      />
+      <ButtonCustom
+        text="Sign In with Apple"
+        color="black"
+        onPress={() => handleSocialLogin('Apple')}
       />
     </View>
   );
