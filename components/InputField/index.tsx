@@ -37,6 +37,7 @@ const styles = StyleSheet.create({
   label: {
     fontSize: 16,
     marginBottom: 6,
+    fontWeight: 'bold',
   },
   input: {
     borderWidth: 1,

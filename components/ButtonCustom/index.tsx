@@ -19,15 +19,15 @@ const ButtonCustom: React.FC<ButtonCustomProps> = ({text, color, onPress}) => {
 
 const styles = StyleSheet.create({
   button: {
-    paddingVertical: 14,
-    borderRadius: 8,
+    paddingVertical: 10,
+    borderRadius: 25,
     alignItems: 'center',
     marginTop: 10,
   },
   buttonText: {
     color: 'white',
     fontWeight: 'bold',
-    fontSize: 16,
+    fontSize: 20,
   },
 });
 
